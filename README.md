@@ -47,6 +47,7 @@ Radar for highly-starred Agent projects: academic skills and practical skills wo
 - [emilkowalski/skills](https://github.com/emilkowalski/skills) — 61,251 ⭐ — 给设计师和工程师的 Skills
 - [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) — 55,052 ⭐ — 教 Agent 用 Obsidian CLI 与开放格式
 - [wshobson/agents](https://github.com/wshobson/agents) — 43,064 ⭐ — Claude Code、Codex、Cursor 等的插件、Agent、Skills 与命令合集
+- [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) — 42,980 ⭐ — AI 提示词优化器：输入一句话想法，几秒生成结构完整的专业提示词，网页直接用，也有浏览器插件，支持 DeepSeek、ChatGPT 等多模型
 - [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) — 41,412 ⭐ — 把 Claude Code 变成游戏开发工作室：49 个 AI Agent、75 个工作流 Skill
 - [vercel-labs/skills](https://github.com/vercel-labs/skills) — 41,399 ⭐ — 开放的 Agent Skills 工具（npx skills）
 - [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) — 36,937 ⭐ — 817 个网络安全 Skills，对应 MITRE ATT&CK 等 6 个框架
@@ -74,3 +75,4 @@ Radar for highly-starred Agent projects: academic skills and practical skills wo
   - 2026-11-19：建库，初版清单。
   - 2026-11-23：刷新全部星数；新收录 12 个项目：rea、ponytail、caveman、taste-skill、security-audit-skill、emilkowalski/skills、wshobson/agents、Anthropic-Cybersecurity-Skills、academic-research-skills-codex、AI-Research-SKILLs、PaperSpine、awesome-openclaw-skills；agentic-awesome-skills 破 5 万，awesome-claude-skills 破 8 万，vercel-labs/skills 破 4 万。
   - 2026-11-30：刷新全部星数；anthropics/skills 破 20 万（202,351），ponytail 破 20 万（201,488），janestreet/agent_skills 一周 +15.2%（10,673 → 12,297）；新收录 10 个项目：archify、deer-flow、OpenMontage、last30days-skill、humanizer、marketingskills、i-have-adhd、Claude-Code-Game-Studios、academic-humanizer、awesome-agent-skills（heilcheng）。
+  - 2026-12-02：新收录 1 个项目：linshenkx/prompt-optimizer（42,980 ⭐，AI 提示词优化器）。
