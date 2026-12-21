@@ -79,6 +79,16 @@ Radar for highly-starred Agent projects: academic skills and practical skills wo
 - [0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent) — 6,180 ⭐ — Nous Hermes Agent 的 Skills、插件与记忆方案目录
 - [libukai/awesome-agent-skills](https://github.com/libukai/awesome-agent-skills) — 5,257 ⭐ — Agent Skills 中文终极指南：快速入门、资源推荐、精选技能与实用工具
 
+## 抖音收藏精选（小宇亲选，星数不高但实用）
+
+> 2026-12-21 从小宇抖音「学习 / 实用 / Agent技能」收藏夹挑出。星数快照 2026-12-21。这批不看星数，看对小宇的实际用处。
+
+- [XiaoGuai23/cad-operations-skill](https://github.com/XiaoGuai23/cad-operations-skill) — 178 ⭐ — 让 AI 操作 CAD/SolidWorks 建模，含水厂（WWTP）等工程场景，与环境工程专业对口，值得优先试
+- [wynneceles/ai-boot-animations](https://github.com/wynneceles/ai-boot-animations) — 330 ⭐ — Codex 等 AI 桌面应用开机动画（龙娘拔剑），不改应用本体，正对小宇的龙娘启动动画需求
+- [XiGuaOhh/codex-prism](https://github.com/XiGuaOhh/codex-prism) — 173 ⭐ — Windows 版 Codex 美化插件：光学 UI、壁纸工坊、像素伙伴；另有白龙娘分支 codex-prism-white-dragon
+
+未确认仓库、暂不收录：Muse 自定义语音 voice-clone-tts（抖音如也）、逆向复刻 Codex 键盘开源仓库（抖音逆向复刻）。已在正表中的抖音收藏：linshenkx/prompt-optimizer、humanizer、academic-research-skills、scientific-agent-skills、ui-ux-pro-max-skill。
+
 ## 怎么盯
 
 - 每周看一次上面这些仓库的星数变化和新发布，变化大的记在这里。
@@ -91,3 +101,4 @@ Radar for highly-starred Agent projects: academic skills and practical skills wo
   - 2026-12-07：刷新全部星数；janestreet/agent_skills 一周 +40.4%（12,297 → 17,272），last30days-skill 破 8 万（81,468）；新收录 2 个合集：awesome-gamedev-agent-skills（13,672 ⭐，游戏开发 Skills 精选）、awesome-hermes-agent（6,130 ⭐，Hermes Agent 目录）；rea 接近 50 万（491,478），claude-plugins-official 接近 5 万（49,314）。
   - 2026-12-14：刷新全部星数；awesome-gamedev-agent-skills 一周 +10.5%（13,672 → 15,106），humanizer 破 8 万（80,354），academic-research-skills 与 scientific-agent-skills 双双破 6 万（60,678 / 60,466），janestreet/agent_skills +8.3%（17,272 → 18,704），rea 逼近 50 万（498,457），claude-plugins-official 逼近 5 万（49,817）；新收录 5 个项目：ui-ux-pro-max-skill（163,363）、graphify（160,622）、hallmark（70,032）、book-to-skill（40,310）、libukai/awesome-agent-skills（5,246，中文指南）；VoltAgent/awesome-agent-skills 已改名为 claude-code-skills（38,066）。
   - 2026-12-21：刷新全部星数；morluto/rea 破 50 万（498,457 → 505,697），anthropics/claude-plugins-official 破 5 万（49,817 → 50,313），janestreet/agent_skills 一周 +11.6%（18,704 → 20,872，破 2 万），awesome-gamedev-agent-skills 一周 +11.6%（15,106 → 16,860）；新收录 5 个项目：cc-switch（162,778）、reverse-skill（46,628）、context-mode（43,248）、ai-website-cloner-template（41,353）、claude-seo（36,411）。
+  - 2026-12-21（抖音收藏）：从小宇抖音「学习 / 实用 / Agent技能」收藏夹挑出 3 个亲选项目单列一节：cad-operations-skill（178）、ai-boot-animations（330）、codex-prism（173）；prompt-optimizer 等已在正表，未重复收录。
